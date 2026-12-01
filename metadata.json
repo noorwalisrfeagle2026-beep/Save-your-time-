@@ -1,0 +1,6 @@
+{
+  "name": "ChromePush",
+  "description": "Automated Chrome Extension packager, Manifest V3 validator, and Chrome Web Store auto-uploader.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
